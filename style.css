@@ -1,0 +1,175 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.navbar{
+    width: 100%;
+    height: 15vh;
+    background-color: rgba(31, 100, 109, 0.781);
+}
+.navul{
+    display: flex;
+    justify-content: space-between;
+}
+.navli{
+    font-size: 24px;
+    color: darkgray;
+    text-transform: uppercase;
+    list-style: none;
+}
+.navli a{
+    text-transform: none;
+    text-decoration: none;
+}
+.bgImg{
+    width: 100%;
+    height:70vh;
+    background-image: url(img2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bgImg p{
+    font-size: 50px;
+    text-transform: uppercase;
+    color: rgb(100, 205, 237);
+    background-color: rgba(12, 50, 59, 0.575);
+    padding: 15px;
+    letter-spacing: 15px;
+}
+.colsect1{
+      width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.div1, .div2, .div3, .div4{
+    width: 24.8%;
+    height: 30vh;
+}
+
+.div1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.div2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.div3 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.div4 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.colsect2{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(6, 19, 37, 0.856);
+}
+.div5{
+    width: 59.9%;
+    height: 100%;
+
+}
+.div5 p{
+    color: rgb(115, 178, 201);
+    text-align: justify;
+}
+.div6{
+    width: 39.9%;
+    height: 100%;
+}
+.div6 img{
+     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    justify-content: space-between;
+}
+.colsect3{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: space-between;
+    background-color: darkslategrey;
+}
+.div7, .div8{
+    width: 100%;
+    height: 40vh;
+}
+.div7{
+    width: 55%;
+    height: 100%;
+    display: flex; 
+    text-align: justify;
+}
+.div7 p{
+    color: #000;
+}
+.div8{
+    width: 44%;
+    background-image: url(img1.jpg);
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.bgImg{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+}
+.form{
+    width: 300px;
+    margin: 50px;
+    padding: 20px;
+    background: #1f4e854f;
+    border-radius: 10px;
+}
+.label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.input textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #c01111;
+    border-radius: 5px;
+}
+.input[type="radio"]{
+    margin-right: 5px;
+
+}
+.label{
+    display: block;
+    margin-top: 10px;
+}
+    .div9{
+        width: 100%;
+        display: flex;
+        justify-content: justify;
+    }
+    p{
+        font-size: 25px;
+        color: #204670;
+        object-fit: cover;
+        object-position: center;
+        
+    }
